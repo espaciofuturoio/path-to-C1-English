@@ -48,6 +48,107 @@ This comprehensive study plan combines structured learning (ABA English) with pr
     - [ ] Third listen: Shadowing (repeat after speaker)
   - [ ] **Vocabulary Extraction:** Create flashcards for new words
 
+#### **Audio Book Suggestions by Phase:**
+
+- [ ] **Phase 1 (A2 Level - Weeks 1-8):**
+  - [ ] "The Little Prince" by Antoine de Saint-Exupéry
+  - [ ] "Charlotte's Web" by E.B. White
+  - [ ] "The Lion, the Witch and the Wardrobe" by C.S. Lewis
+  - [ ] "Matilda" by Roald Dahl
+  - [ ] "Charlie and the Chocolate Factory" by Roald Dahl
+  - [ ] "The Secret Garden" by Frances Hodgson Burnett
+  - [ ] "Alice's Adventures in Wonderland" by Lewis Carroll
+  - [ ] "Peter Pan" by J.M. Barrie
+
+- [ ] **Phase 2 (B1 Level - Weeks 9-16):**
+  - [ ] "The Alchemist" by Paulo Coelho
+  - [ ] "Animal Farm" by George Orwell
+  - [ ] "The Old Man and the Sea" by Ernest Hemingway
+  - [ ] "Of Mice and Men" by John Steinbeck
+  - [ ] "The Great Gatsby" by F. Scott Fitzgerald
+  - [ ] "To Kill a Mockingbird" by Harper Lee
+  - [ ] "Lord of the Flies" by William Golding
+  - [ ] "Fahrenheit 451" by Ray Bradbury
+
+- [ ] **Phase 3 (B2 Level - Weeks 17-24):**
+  - [ ] "1984" by George Orwell
+  - [ ] "Brave New World" by Aldous Huxley
+  - [ ] "The Catcher in the Rye" by J.D. Salinger
+  - [ ] "Pride and Prejudice" by Jane Austen
+  - [ ] "Jane Eyre" by Charlotte Brontë
+  - [ ] "Wuthering Heights" by Emily Brontë
+  - [ ] "The Picture of Dorian Gray" by Oscar Wilde
+  - [ ] "Frankenstein" by Mary Shelley
+
+- [ ] **Phase 4 (B2-C1 Level - Weeks 25-32):**
+  - [ ] "The Handmaid's Tale" by Margaret Atwood
+  - [ ] "The Road" by Cormac McCarthy
+  - [ ] "Never Let Me Go" by Kazuo Ishiguro
+  - [ ] "The Kite Runner" by Khaled Hosseini
+  - [ ] "Life of Pi" by Yann Martel
+  - [ ] "The Curious Incident of the Dog in the Night-Time" by Mark Haddon
+  - [ ] "The Book Thief" by Markus Zusak
+  - [ ] "The Lovely Bones" by Alice Sebold
+
+- [ ] **Phase 5 (C1 Level - Weeks 33-40):**
+  - [ ] "Beloved" by Toni Morrison
+  - [ ] "The Color Purple" by Alice Walker
+  - [ ] "One Hundred Years of Solitude" by Gabriel García Márquez
+  - [ ] "Midnight's Children" by Salman Rushdie
+  - [ ] "The English Patient" by Michael Ondaatje
+  - [ ] "The Remains of the Day" by Kazuo Ishiguro
+  - [ ] "Atonement" by Ian McEwan
+  - [ ] "The Corrections" by Jonathan Franzen
+
+- [ ] **Phase 6 (C1 Mastery - Weeks 41-48):**
+  - [ ] "Ulysses" by James Joyce (abridged version)
+  - [ ] "The Sound and the Fury" by William Faulkner
+  - [ ] "Gravity's Rainbow" by Thomas Pynchon (selected chapters)
+  - [ ] "Infinite Jest" by David Foster Wallace (selected sections)
+  - [ ] "The Recognitions" by William Gaddis
+  - [ ] "Underworld" by Don DeLillo
+  - [ ] "White Noise" by Don DeLillo
+  - [ ] "The Crying of Lot 49" by Thomas Pynchon
+
+#### **Alternative Non-Fiction Suggestions:**
+
+- [ ] **Business & Professional (Weeks 5-8, 17-24):**
+  - [ ] "The 7 Habits of Highly Effective People" by Stephen Covey
+  - [ ] "How to Win Friends and Influence People" by Dale Carnegie
+  - [ ] "The Lean Startup" by Eric Ries
+  - [ ] "Good to Great" by Jim Collins
+  - [ ] "The Art of War" by Sun Tzu
+  - [ ] "Think and Grow Rich" by Napoleon Hill
+  - [ ] "The Power of Habit" by Charles Duhigg
+  - [ ] "Atomic Habits" by James Clear
+
+- [ ] **Science & Technology (Weeks 17-24, 25-32):**
+  - [ ] "A Brief History of Time" by Stephen Hawking
+  - [ ] "The Selfish Gene" by Richard Dawkins
+  - [ ] "Sapiens" by Yuval Noah Harari
+  - [ ] "The Sixth Extinction" by Elizabeth Kolbert
+  - [ ] "The Immortal Life of Henrietta Lacks" by Rebecca Skloot
+  - [ ] "The Emperor of All Maladies" by Siddhartha Mukherjee
+  - [ ] "The Gene" by Siddhartha Mukherjee
+  - [ ] "The Future of the Mind" by Michio Kaku
+
+- [ ] **Personal Development (Weeks 33-40, 41-48):**
+  - [ ] "Man's Search for Meaning" by Viktor Frankl
+  - [ ] "The Road Less Traveled" by M. Scott Peck
+  - [ ] "The Four Agreements" by Don Miguel Ruiz
+  - [ ] "The Power of Now" by Eckhart Tolle
+  - [ ] "Daring Greatly" by Brené Brown
+  - [ ] "Mindset" by Carol Dweck
+  - [ ] "Grit" by Angela Duckworth
+  - [ ] "Flow" by Mihaly Csikszentmihalyi
+
+#### **Listening Tips:**
+- [ ] **Speed Control:** Start at 0.75x speed, gradually increase to 1.25x
+- [ ] **Note-Taking:** Use Cornell method for structured notes
+- [ ] **Vocabulary:** Create flashcards for new words and phrases
+- [ ] **Comprehension:** Summarize each chapter in your own words
+- [ ] **Discussion:** Practice explaining the book's main ideas to others
+
 - [ ] **4. Speaking Practice (Self-Presentations)**
   - [ ] **Format:** 3-5 minute presentations on various topics
   - [ ] **Topics:** Current events, personal experiences, book summaries
